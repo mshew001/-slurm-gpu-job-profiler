@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slurm-gpu-job-profiler"
+version = "0.1.0"
+description = "Profile Slurm GPU jobs from sacct accounting and DCGM telemetry to find idle and underutilized allocations."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Minda Shewangizaw" }]
+requires-python = ">=3.9"
+keywords = ["slurm", "gpu", "dcgm", "hpc", "accounting"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: System :: Systems Administration",
+]
+dependencies = []
+
+[project.scripts]
+slurm-gpu-profiler = "slurm_gpu_profiler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

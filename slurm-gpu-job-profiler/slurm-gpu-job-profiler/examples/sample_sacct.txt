@@ -1,0 +1,16 @@
+# Synthetic example sacct export for local testing. Not real cluster data.
+# Generated in the style of:
+#   sacct -P -X -S 2026-01-01 -E 2026-01-08 \
+#     --format=JobID,JobName,User,Account,Partition,State,Elapsed,AllocTRES
+JobID|JobName|User|Account|Partition|State|Elapsed|AllocTRES
+10421|train_resnet|alice|vision|gpu-a100|COMPLETED|04:30:00|cpu=16,mem=128G,node=1,billing=16,gres/gpu=2
+10422|notebook|bob|dev|gpu-a100|TIMEOUT|1-02:15:00|cpu=8,mem=64G,node=1,billing=8,gres/gpu=1
+10423|finetune_llm|carol|nlp|gpu-h100|COMPLETED|12:00:00|cpu=64,mem=512G,node=2,billing=64,gres/gpu:h100=8
+10424|eval_sweep|alice|vision|gpu-a100|COMPLETED|00:45:30|cpu=8,mem=64G,node=1,billing=8,gres/gpu:a100=1
+10425|preprocess|dave|data|gpu-a100|COMPLETED|03:10:00|cpu=4,mem=32G,node=1,billing=4,gres/gpu=1
+10426|debug_session|bob|dev|gpu-h100|CANCELLED by 1002|01:20:00|cpu=16,mem=128G,node=1,billing=16,gres/gpu:h100=2
+10427|array_infer_3|carol|nlp|gpu-a100|COMPLETED|00:32:10|cpu=8,mem=64G,node=1,billing=8,gres/gpu=1
+10428|cpu_etl|dave|data|cpu|COMPLETED|02:00:00|cpu=32,mem=128G,node=1,billing=32
+10429|benchmark|erin|perf|gpu-h100|COMPLETED|00:15:00|cpu=8,mem=64G,node=1,billing=8,gres/gpu:h100=1
+10421.batch|batch|alice|vision|gpu-a100|COMPLETED|04:29:58|cpu=16,mem=128G,node=1,billing=16,gres/gpu=2
+10421.extern|extern|alice|vision|gpu-a100|COMPLETED|04:30:00|cpu=16,mem=128G,node=1,billing=16
